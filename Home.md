@@ -1,6 +1,6 @@
 # Bloodborne for macOS
 
-A native Apple Silicon port of Bloodborne, with a launcher and in-game settings menu. The project is experimental and playable.
+A native Apple Silicon port of Bloodborne, with a launcher and in-game settings menu. The project is experimental and playable. It is built on [bbport](https://github.com/deadinside28/bloodborne_pc) by deadinside28, the Linux port it started from, and on [shadPS4](https://github.com/shadps4-emu/shadPS4); see [Credits and licenses](Credits-and-licenses).
 
 **In progress:** a recompiler that turns the game's code, from your own copy, into native code. Every function is generated and the game runs on them; the work now is speed. See [Recompilation status](Recompilation-status).
 
