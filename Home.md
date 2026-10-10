@@ -2,7 +2,7 @@
 
 A native Apple Silicon port of Bloodborne, with a launcher and in-game settings menu. The project is experimental and playable.
 
-**In progress:** a recompiler that turns the game's code, from your own copy, into native code. See [Recompilation status](Recompilation-status).
+**In progress:** a recompiler that turns the game's code, from your own copy, into native code. Every function is generated and the game runs on them; the work now is speed. See [Recompilation status](Recompilation-status).
 
 **You need your own decrypted Bloodborne dump with update 1.09. No game files are included.**
 
