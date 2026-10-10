@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This wiki has moved.** The macOS app and its guides: [bloodborne-mac wiki](https://github.com/PabloVSouza/bloodborne-mac/wiki).
+> The recompiler: [bloodborne-recomp wiki](https://github.com/PabloVSouza/bloodborne-recomp/wiki).
+> The runtime: [bloodborne-runtime](https://github.com/PabloVSouza/bloodborne-runtime).
+
 # Bloodborne for macOS
 
 A native Apple Silicon port of Bloodborne, with a launcher and in-game settings menu. The project is experimental and playable. It is built on [bbport](https://github.com/deadinside28/bloodborne_pc) by deadinside28, the Linux port it started from, and on [shadPS4](https://github.com/shadps4-emu/shadPS4); see [Credits and licenses](Credits-and-licenses).
