@@ -2,7 +2,7 @@
 
 A native Apple Silicon port of Bloodborne, with a launcher and in-game settings menu. The project is experimental and playable.
 
-**In progress:** replacing the game's code with native code, one function at a time. See [Decompilation status](Decompilation-status).
+**In progress:** a recompiler that turns the game's code, from your own copy, into native code. See [Recompilation status](Recompilation-status).
 
 **You need your own decrypted Bloodborne dump with update 1.09. No game files are included.**
 
@@ -21,7 +21,7 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 - [How it works](How-it-works)
 - [Native arm64 translator](Native-arm64)
 - [macOS performance notes](macOS-performance)
-- [Decompilation](Decompilation) · [status](Decompilation-status)
+- [Recompilation](Recompilation) · [status](Recompilation-status)
 - [Credits and licenses](Credits-and-licenses)
 
 Project: [PabloVSouza/bloodborne_mac](https://github.com/PabloVSouza/bloodborne_mac) · [Latest release](https://github.com/PabloVSouza/bloodborne_mac/releases/latest) · [Report an issue](https://github.com/PabloVSouza/bloodborne_mac/issues)

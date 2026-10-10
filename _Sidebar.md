@@ -15,6 +15,6 @@
 - [How it works](How-it-works)
 - [Native arm64](Native-arm64)
 - [macOS performance](macOS-performance)
-- [Decompilation](Decompilation)
-- [Decompilation status](Decompilation-status)
+- [Recompilation](Recompilation)
+- [Recompilation status](Recompilation-status)
 - [Credits](Credits-and-licenses)
