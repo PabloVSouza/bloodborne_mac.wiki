@@ -1,7 +1,7 @@
 > [!IMPORTANT]
-> **This wiki has moved.** The macOS app and its guides: [bloodborne-mac wiki](https://github.com/PabloVSouza/bloodborne-mac/wiki).
-> The recompiler: [bloodborne-recomp wiki](https://github.com/PabloVSouza/bloodborne-recomp/wiki).
-> The runtime: [bloodborne-runtime](https://github.com/PabloVSouza/bloodborne-runtime).
+> **This wiki has moved.** The macOS app and its guides: [bloodborne-mac wiki](https://github.com/bloodborne-native/bloodborne-mac/wiki).
+> The recompiler: [bloodborne-recomp wiki](https://github.com/bloodborne-native/bloodborne-recomp/wiki).
+> The runtime: [bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime).
 
 # Bloodborne for macOS
 
